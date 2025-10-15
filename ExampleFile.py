@@ -8,5 +8,5 @@ def summation(a: int, b: float) -> float:
     print(a)                                                          #                     explains what this function is intended to do. Preferably, place its usage.
     print(b)
     print(a, b)
-    _sum = operand.add(a, b)
+    _sum = operator.add(a, b)
     return _sum
